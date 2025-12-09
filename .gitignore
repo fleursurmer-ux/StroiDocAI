@@ -54,3 +54,6 @@ venv.bak/
 voices/
 photos/
 output.pdf
+
+# Other
+.DS_Store
